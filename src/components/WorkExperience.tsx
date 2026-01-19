@@ -6,6 +6,27 @@ export default function WorkExperience(){
             <div className="grid grid-cols-1 md:grid-cols-3 pb-8 gap-y-4">
                 <div className="flex items-center gap-4 md:block">
                     <Avatar className="h-12 w-12 bg-slate-200 md:hidden">
+                        <AvatarImage src="https://raw.githubusercontent.com/ichsan-frds/Image-Repo/refs/heads/main/ParagonCorp_50px.png" />
+                    </Avatar>
+                    <div>
+                        <h3 className='font-bold'>ParagonCorp</h3>
+                        <h3 className='text-slate-600'>Technology Solution Intern - Finance</h3>
+                    </div>
+                </div>
+                    <Avatar className="h-12 w-12 bg-slate-200 justify-self-center self-center hidden md:block">
+                        <AvatarImage src="https://raw.githubusercontent.com/ichsan-frds/Image-Repo/refs/heads/main/ParagonCorp_50px.png" />
+                    </Avatar>
+                    <h3 className="md:justify-self-end self-center text-slate-600">October 2025 - December 2025</h3>
+                    <p className="md:col-span-3 text-sm text-slate-400 leading-7">
+                        Played a crucial role in the BRAVE Transformation Project, a large–scale IT infrastructure transition impacting end-to-end business processes across ParagonCorp’s ecosystem. <br />
+                        • Collaborated with 30+ developers and finance users across six finance products to support development, testing, and deployment activities. <br />
+                        • Served as a communication anchor between developers and users — facilitating requirement alignment, coordinating feedback loops, and actively participating in testing from both the technical and user perspective. <br />
+                        • Developed and maintained 12 user guides and video tutorials covering six finance products, helping new and existing users navigate ParagonCorp’s finance surrounding applications.
+                    </p>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-3 pb-8 gap-y-4">
+                <div className="flex items-center gap-4 md:block">
+                    <Avatar className="h-12 w-12 bg-slate-200 md:hidden">
                         <AvatarImage src="https://raw.githubusercontent.com/ichsan-frds/Image-Repo/refs/heads/main/IDX_50px.png" />
                     </Avatar>
                     <div>

@@ -58,7 +58,7 @@ function App() {
           <div className='grid grid-cols-1 md:grid-cols-2 gap-x-12 px-8 pt-16'>
               <div className='col-span-1 space-y-4'>
                   <p className='text-slate-600 font-medium'>Welcome Strangers!</p>
-                  <h1 className='text-4xl font-medium'>I'm Ichsan, a Data Enthusiast from Indonesia</h1>
+                  <h1 className='text-4xl font-medium'>I'm Ichsan, AI & Data Enthusiast from Indonesia</h1>
                   <div className='flex gap-x-4 text-slate-600'>
                       <span className='flex gap-x-2'><GiArtificialIntelligence size={24}/>Data Science</span>
                       <span className='flex gap-x-2'><MdDataThresholding size={24}/>Data Analysis</span>
@@ -160,7 +160,7 @@ function App() {
                         : 'bg-white text-black'
                     }`}
                   >
-                    Data
+                    AI & Data
                   </button>
                   <button
                     onClick={() => setActiveProject('softdev')}

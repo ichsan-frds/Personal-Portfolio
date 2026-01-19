@@ -10,10 +10,10 @@ export default function Footer() {
                 <h1 className="font-bold text-end text-7xl sm:text-9xl xl:text-[150px] pt-8">TALK</h1>
             </div>
             <div className="flex justify-end gap-x-8">
-              <a href="mailto:muhammadichsan35341@gmail.com"><CiMail className="w-10 h-10 sm:w-16 sm:h-16"/></a>
-              <a href="https://www.instagram.com/ichsan.frds/"><CiInstagram className="w-10 h-10 sm:w-16 sm:h-16"/></a>
-              <a href="https://www.linkedin.com/in/ichsanfrds/"><CiLinkedin className="w-10 h-10 sm:w-16 sm:h-16"/></a>
-              <a href="https://github.com/ichsan-frds"><FaGithub className="w-10 h-10 sm:w-16 sm:h-16"/></a>
+              <a href="mailto:muhammadichsan35341@gmail.com" title="Gmail"><CiMail className="w-10 h-10 sm:w-16 sm:h-16"/></a>
+              <a href="https://www.instagram.com/ichsan.frds/" title="Instagram"><CiInstagram className="w-10 h-10 sm:w-16 sm:h-16"/></a>
+              <a href="https://www.linkedin.com/in/ichsanfrds/" title="Linkedin"><CiLinkedin className="w-10 h-10 sm:w-16 sm:h-16"/></a>
+              <a href="https://github.com/ichsan-frds" title="GitHub"><FaGithub className="w-10 h-10 sm:w-16 sm:h-16"/></a>
             </div>
         </div>
     </footer>

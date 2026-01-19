@@ -16,7 +16,7 @@ export default function OrganizationalExperience(){
                     <Avatar className="h-12 w-12 bg-slate-200 justify-self-center self-center hidden md:block">
                         <AvatarImage src="https://raw.githubusercontent.com/ichsan-frds/Image-Repo/refs/heads/main/Kadinyi_50px.png" />
                     </Avatar>
-                    <h3 className="md:justify-self-end self-center text-slate-600">April 2025 - Present</h3>
+                    <h3 className="md:justify-self-end self-center text-slate-600">April 2025 - December 2025</h3>
                     <p className="md:col-span-3 text-sm text-slate-400 leading-7">
                         Responsible for gathering both primary and secondary data to provide comprehensive analysis of various issues—either regularly or upon request
                     </p>
