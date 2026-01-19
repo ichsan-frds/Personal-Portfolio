@@ -6,6 +6,24 @@ export default function WorkExperience(){
             <div className="grid grid-cols-1 md:grid-cols-3 pb-8 gap-y-4">
                 <div className="flex items-center gap-4 md:block">
                     <Avatar className="h-12 w-12 bg-slate-200 md:hidden">
+                        <AvatarImage src="https://raw.githubusercontent.com/ichsan-frds/Image-Repo/refs/heads/main/AppleDevAcademy_50px.png" />
+                    </Avatar>
+                    <div>
+                        <h3 className='font-bold'>Apple Developer Academy @ BINUS - Bali</h3>
+                        <h3 className='text-slate-600'>Junior iOS Developer</h3>
+                    </div>
+                </div>
+                    <Avatar className="h-12 w-12 bg-slate-200 justify-self-center self-center hidden md:block">
+                        <AvatarImage src="https://raw.githubusercontent.com/ichsan-frds/Image-Repo/refs/heads/main/AppleDevAcademy_50px.png" />
+                    </Avatar>
+                    <h3 className="md:justify-self-end self-center text-slate-600">March 2026 - December 2026</h3>
+                    <p className="md:col-span-3 text-sm text-slate-400 leading-7">
+                        Successfully selected from over 13.000 applicants as one of the 175 participants in Cohort 9, with 1.3% acceptance rate.
+                    </p>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-3 pb-8 gap-y-4">
+                <div className="flex items-center gap-4 md:block">
+                    <Avatar className="h-12 w-12 bg-slate-200 md:hidden">
                         <AvatarImage src="https://raw.githubusercontent.com/ichsan-frds/Image-Repo/refs/heads/main/ParagonCorp_50px.png" />
                     </Avatar>
                     <div>
