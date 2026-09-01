@@ -64,7 +64,7 @@ function App() {
                       <span className='flex gap-x-2'><GiArtificialIntelligence size={24}/>Data Science</span>
                       <span className='flex gap-x-2'><MdDataThresholding size={24}/>Data Analysis</span>
                   </div>
-                  <p className='text-slate-600'>Universitas Padjajaran Undergraduate driven by a deep curiosity about how the world works and how technology fits into it.
+                  <p className='text-slate-600'>Driven by a deep curiosity about how the world works and how technology fits into it.
                     I believe that learning never truly ends, and I aim to use my skills and experiences to empower others and contribute meaningfully to the world around me.
                   </p>
                   <div className='grid grid-cols-1 sm:grid-cols-2 justify-self-center gap-4'>
