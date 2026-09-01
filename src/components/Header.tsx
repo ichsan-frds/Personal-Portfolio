@@ -31,10 +31,10 @@ export default function Header() {
                 <AvatarImage src="https://raw.githubusercontent.com/ichsan-frds/Image-Repo/refs/heads/main/Avatar_Ichsan_50px.png" />
             </Avatar>
             <div className="hidden sm:flex gap-8 items-center tracking-wide">
-                <a href="#experience">Experience</a>
-                <a href="#projects">Projects</a>
-                <a href="#certifications">Certifications</a>
-                <a href="#connect">Connect</a>
+                <a className='hover:scale-115 transition-transform duration-300' href="#experience">Experience</a>
+                <a className='hover:scale-115 transition-transform duration-300' href="#projects">Projects</a>
+                <a className='hover:scale-115 transition-transform duration-300' href="#certifications">Certifications</a>
+                <a className='hover:scale-115 transition-transform duration-300' href="#connect">Connect</a>
                 {/* <button
                 onClick={() => {
                     const newMode = mode === 'dark' ? 'light' : 'dark';

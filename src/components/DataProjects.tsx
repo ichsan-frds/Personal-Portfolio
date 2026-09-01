@@ -9,6 +9,7 @@ import {
 } from "../components/ui/dialog"
 import { TbReportSearch } from "react-icons/tb";
 import { FaImage } from "react-icons/fa";
+import { CTAButton } from "./custom-ui/CTAButton";
 
 export default function DataProjects(){
     return (
@@ -24,10 +25,22 @@ export default function DataProjects(){
                     <h1 className='font-medium text-lg leading-7 tracking-wide'>EEG Sleep Stage Classification</h1>
                     <h2 className='text-sm text-slate-600 tracking-wide'>This project implements an end-to-end sleep stage classification pipeline from PSG/EEG signals using two approaches—EEGNet and YASA—evaluated on a subset of the Sleep Physionet dataset with 30-second epochs across five sleep stages (W, N1, N2, N3, REM).</h2>
                     <div className="flex gap-8">
-                        <a href="https://github.com/ichsan-frds/EEG-Sleep-Stage-Classification" title="GitHub"><FaGithub className="w-8 h-8 sm:w-10 sm:h-10 cursor-pointer"/></a>
+                        <CTAButton 
+                            href="https://github.com/ichsan-frds/EEG-Sleep-Stage-Classification" 
+                            title="GitHub" 
+                            logo={FaGithub}
+                        />
                         <Dialog>
                             <DialogTrigger asChild>
-                                <TbReportSearch className="w-8 h-8 sm:w-10 sm:h-10 cursor-pointer" title="Tech Report"/>
+                                <button
+                                    type="button"
+                                    className="group inline-block w-8 h-8 sm:w-10 sm:h-10 shrink-0 focus:outline-none"
+                                >
+                                    <TbReportSearch 
+                                        title="Tech Report" 
+                                        className="w-full h-full transform-gpu origin-center transition-transform duration-300 group-hover:scale-110 cursor-pointer" 
+                                    />
+                                </button>
                             </DialogTrigger>
                             <DialogContent className="max-w-4xl h-[90vh] p-6">
                                 <DialogHeader>
@@ -44,7 +57,15 @@ export default function DataProjects(){
                         </Dialog>
                         <Dialog>
                             <DialogTrigger asChild>
-                                <FaImage className="w-8 h-8 sm:w-10 sm:h-10 cursor-pointer" title="Poster"/>
+                                <button
+                                    type="button"
+                                    className="group inline-block w-8 h-8 sm:w-10 sm:h-10 shrink-0 focus:outline-none"
+                                >
+                                    <FaImage 
+                                        title="Poster" 
+                                        className="w-full h-full transform-gpu origin-center transition-transform duration-300 group-hover:scale-110 cursor-pointer" 
+                                    />
+                                </button>
                             </DialogTrigger>
                             <DialogContent className="max-w-4xl h-[90vh] p-6">
                                 <DialogHeader>
@@ -76,7 +97,11 @@ export default function DataProjects(){
                     <h1 className='font-medium text-lg leading-7 tracking-wide'>Olist Data Warehouse</h1>
                     <h2 className='text-sm text-slate-600 tracking-wide'>This project aims to implement a data warehouse pipeline for a Brazillian E-Commerce platform Olist by performing ETL processes and creating visualizations for deeper analytical insights.</h2>
                     <div className="flex gap-8">
-                        <a href="https://github.com/ichsan-frds/Olist-Data-Warehouse" title="GitHub"><FaGithub className="w-8 h-8 sm:w-10 sm:h-10"/></a>
+                        <CTAButton 
+                            href="https://github.com/ichsan-frds/Olist-Data-Warehouse" 
+                            title="GitHub" 
+                            logo={FaGithub}
+                        />
                     </div>
                 </div>
             </div>
@@ -91,7 +116,11 @@ export default function DataProjects(){
                     <h1 className='font-medium text-lg leading-7 tracking-wide'>Bank Customer Deposit Classification</h1>
                     <h2 className='text-sm text-slate-600 tracking-wide'>This Project aims to develop a machine learning model that predicts whether a bank customer will subscribe to a term deposit, based on a wide range of features.</h2>
                     <div className="flex gap-8">
-                        <a href="https://github.com/ichsan-frds/Bank-Customer-Deposit-Classification" title="GitHub"><FaGithub className="w-8 h-8 sm:w-10 sm:h-10"/></a>
+                        <CTAButton 
+                            href="https://github.com/ichsan-frds/Bank-Customer-Deposit-Classification" 
+                            title="GitHub" 
+                            logo={FaGithub}
+                        />
                     </div>
                 </div>
             </div>
@@ -106,7 +135,11 @@ export default function DataProjects(){
                     <h1 className='font-medium text-lg leading-7 tracking-wide'>Freshwater Quality Classification</h1>
                     <h2 className='text-sm text-slate-600 tracking-wide'>This project aims to develop a machine learning model that predicts the quality grade of freshwater measurements based on various features such as in-situ readings, lab workflows, ecological context, and regulatory standards.</h2>
                     <div className="flex gap-8">
-                        <a href="https://github.com/ichsan-frds/Freshwater-Quality-Classification" title="GitHub"><FaGithub className="w-8 h-8 sm:w-10 sm:h-10"/></a>
+                        <CTAButton 
+                            href="https://github.com/ichsan-frds/Freshwater-Quality-Classification" 
+                            title="GitHub" 
+                            logo={FaGithub}
+                        />
                     </div>
                 </div>
             </div>
@@ -121,7 +154,11 @@ export default function DataProjects(){
                     <h1 className='font-medium text-lg leading-7 tracking-wide'>Coppa Risk Classification</h1>
                     <h2 className='text-sm text-slate-600 tracking-wide'>This project aims to develop a machine learning model that predicts whether a mobile application is at risk of violating the Children’s Online Privacy Protection Act (COPPA), based on various app-level features.</h2>
                     <div className="flex gap-8">
-                        <a href="https://github.com/ichsan-frds/Coppa-Risk-Classification" title="GitHub"><FaGithub className="w-8 h-8 sm:w-10 sm:h-10"/></a>
+                        <CTAButton 
+                            href="https://github.com/ichsan-frds/Coppa-Risk-Classification" 
+                            title="GitHub" 
+                            logo={FaGithub}
+                        />
                     </div>
                 </div>
             </div>
@@ -136,10 +173,22 @@ export default function DataProjects(){
                     <h1 className='font-medium text-lg leading-7 tracking-wide'>Credit Risk Prediction</h1>
                     <h2 className='text-sm text-slate-600 tracking-wide'>This project aims to create a predictive model to assist lending companies in their decision making to either accept or reject a loan, in hope to reduce error and increase company profits.</h2>
                     <div className="flex gap-8">
-                        <a href="https://github.com/ichsan-frds/IDX-Credit-Risk-Prediction" title="GitHub"><FaGithub className="w-8 h-8 sm:w-10 sm:h-10 cursor-pointer"/></a>
+                        <CTAButton 
+                            href="https://github.com/ichsan-frds/IDX-Credit-Risk-Prediction" 
+                            title="GitHub" 
+                            logo={FaGithub}
+                        />
                         <Dialog>
                             <DialogTrigger asChild>
-                                <HiOutlinePresentationChartLine className="w-8 h-8 sm:w-10 sm:h-10 cursor-pointer" title="Presentation"/>
+                                <button
+                                    type="button"
+                                    className="group inline-block w-8 h-8 sm:w-10 sm:h-10 shrink-0 focus:outline-none"
+                                >
+                                    <HiOutlinePresentationChartLine 
+                                        title="Presentation" 
+                                        className="w-full h-full transform-gpu origin-center transition-transform duration-300 group-hover:scale-110 cursor-pointer" 
+                                    />
+                                </button>
                             </DialogTrigger>
                             <DialogContent className="max-w-4xl h-[90vh] p-6">
                                 <DialogHeader>
@@ -169,7 +218,11 @@ export default function DataProjects(){
                     <h1 className='font-medium text-lg leading-7 tracking-wide'>Agriclime</h1>
                     <h2 className='text-sm text-slate-600 tracking-wide'>AgriClime is a weather-based application designed to help Indonesian farmers manage weather uncertainty through early warnings and tailored farming recommendations. By improving decision-making and offering predictive insights, it supports short-term productivity and long-term agricultural sustainability.</h2>
                     <div className="flex gap-8">
-                        <a href="https://github.com/nrkahfirhmd/agriclime-ml" title="GitHub"><FaGithub className="w-8 h-8 sm:w-10 sm:h-10"/></a>
+                        <CTAButton 
+                            href="https://github.com/nrkahfirhmd/agriclime-ml" 
+                            title="GitHub" 
+                            logo={FaGithub}
+                        />
                     </div>
                 </div>
             </div>

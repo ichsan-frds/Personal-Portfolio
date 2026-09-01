@@ -111,21 +111,21 @@ function App() {
             <div className='flex justify-center'>
                 <h2 className='text-color-change text-slate-300 pt-8'>I love coding.</h2></div>
             </div>
-          <div className='px-8 space-y-8 pb-16'>
-            <h1 id="experience" className='text-3xl font-bold tracking-tight'>Experience</h1>
-            <div className='text-lg text-slate-600 leading-7 tracking-wide'>
-              <h2>"Be thankful for everything that happens in your life; it’s all an <span className='text-red-300'>experience</span>."</h2>
-              <div className='flex justify-end'>
-                  <h2 className='justify-self-end'>- Roy T. Bennett</h2>
+            <div className='px-8 space-y-8 pb-16'>
+              <h1 id="experience" className='text-3xl font-bold tracking-tight'>Experience</h1>
+              <div className='text-lg text-slate-600 leading-7 tracking-wide'>
+                <h2>"Be thankful for everything that happens in your life; it’s all an <span className='text-red-300'>experience</span>."</h2>
+                <div className='flex justify-end'>
+                    <h2 className='justify-self-end'>- Roy T. Bennett</h2>
+                </div>
               </div>
-            </div>
-            <div className="flex border-slate-600 border rounded-full overflow-hidden text-sm justify-evenly my-8">
+              <div className="group flex border-slate-600 border rounded-full overflow-hidden text-sm justify-evenly my-8">
                 <button
                   onClick={() => setActiveExp('work')}
                   className={`px-6 py-2 font-semibold transition-all duration-300 w-full cursor-pointer ${
                     activeExp === 'work'
-                      ? 'bg-black text-white'
-                      : 'bg-white text-black'
+                      ? 'bg-black text-white group-has-[.inactive-btn:hover]:bg-white group-has-[.inactive-btn:hover]:text-black'
+                      : 'inactive-btn bg-white text-black hover:bg-black hover:text-white'
                   }`}
                 >
                   Work
@@ -134,13 +134,13 @@ function App() {
                   onClick={() => setActiveExp('organizational')}
                   className={`px-6 py-2 font-semibold transition-all duration-300 w-full cursor-pointer ${
                     activeExp === 'organizational'
-                      ? 'bg-black text-white'
-                      : 'bg-white text-black'
+                      ? 'bg-black text-white group-has-[.inactive-btn:hover]:bg-white group-has-[.inactive-btn:hover]:text-black'
+                      : 'inactive-btn bg-white text-black hover:bg-black hover:text-white'
                   }`}
                 >
                   Organizational
                 </button>
-              </div>
+            </div>
               {activeExp === 'work' && <WorkExperience />}
               {activeExp === 'organizational' && <OrganizationalExperience />}
           </div>
@@ -152,38 +152,38 @@ function App() {
                     <h2 className='justify-self-end'>- Jim Highsmith</h2>
                 </div>
               </div>
-              <div className="flex border-slate-600 border rounded-full overflow-hidden text-sm justify-evenly my-8">
-                  <button
-                    onClick={() => setActiveProject('data')}
-                    className={`px-6 py-2 font-semibold transition-all duration-300 w-full cursor-pointer ${
-                      activeProject === 'data'
-                        ? 'bg-black text-white'
-                        : 'bg-white text-black'
-                    }`}
-                  >
-                    AI & Data
-                  </button>
-                  <button
-                    onClick={() => setActiveProject('softdev')}
-                    className={`px-6 py-2 font-semibold transition-all duration-300 w-full cursor-pointer ${
-                      activeProject === 'softdev'
-                        ? 'bg-black text-white'
-                        : 'bg-white text-black'
-                    }`}
-                  >
-                    Software Dev
-                  </button>
-                  <button
-                    onClick={() => setActiveProject('gamedev')}
-                    className={`px-6 py-2 font-semibold transition-all duration-300 w-full cursor-pointer ${
-                      activeProject === 'gamedev'
-                        ? 'bg-black text-white'
-                        : 'bg-white text-black'
-                    }`}
-                  >
-                    Game Dev
-                  </button>
-              </div>
+              <div className="group flex border-slate-600 border rounded-full overflow-hidden text-sm justify-evenly my-8">
+                <button
+                  onClick={() => setActiveProject('data')}
+                  className={`px-6 py-2 font-semibold transition-all duration-300 w-full cursor-pointer ${
+                    activeProject === 'data'
+                      ? 'bg-black text-white group-has-[.inactive-btn:hover]:bg-white group-has-[.inactive-btn:hover]:text-black'
+                      : 'inactive-btn bg-white text-black hover:bg-black hover:text-white'
+                  }`}
+                >
+                  AI & Data
+                </button>
+                <button
+                  onClick={() => setActiveProject('softdev')}
+                  className={`px-6 py-2 font-semibold transition-all duration-300 w-full cursor-pointer ${
+                    activeProject === 'softdev'
+                      ? 'bg-black text-white group-has-[.inactive-btn:hover]:bg-white group-has-[.inactive-btn:hover]:text-black'
+                      : 'inactive-btn bg-white text-black hover:bg-black hover:text-white'
+                  }`}
+                >
+                  Software Dev
+                </button>
+                <button
+                  onClick={() => setActiveProject('gamedev')}
+                  className={`px-6 py-2 font-semibold transition-all duration-300 w-full cursor-pointer ${
+                    activeProject === 'gamedev'
+                      ? 'bg-black text-white group-has-[.inactive-btn:hover]:bg-white group-has-[.inactive-btn:hover]:text-black'
+                      : 'inactive-btn bg-white text-black hover:bg-black hover:text-white'
+                  }`}
+                >
+                  Game Dev
+                </button>
+            </div>
               {activeProject === 'data' && <DataProjects />}
               {activeProject === 'softdev' && <SoftdevProjects />}
               {activeProject === 'gamedev' && <GameDevProjects />}

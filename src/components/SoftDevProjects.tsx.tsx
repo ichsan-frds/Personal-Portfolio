@@ -10,6 +10,7 @@ import {
   DialogTitle,
   DialogTrigger,
 } from "../components/ui/dialog"
+import { CTAButton } from "./custom-ui/CTAButton";
 
 export default function SoftdevProjects(){
     return (
@@ -29,7 +30,11 @@ export default function SoftdevProjects(){
                     <h2 className='font-medium text-sm'>iOS Developer & AR Developer</h2>
                     <h2 className='text-sm text-slate-600 tracking-wide'>Little StAR brings children’s stories to life through an interactive iOS AR experience, combining magical engagement with many interaction variety to keep kids focused without overstimulating them.</h2>
                     <div className="flex gap-8">
-                        <a href="https://testflight.apple.com/join/A6a5Sj7E" title="Testflight"><TbPropeller className="w-8 h-8 sm:w-10 sm:h-10"/></a>
+                        <CTAButton 
+                            href="https://testflight.apple.com/join/A6a5Sj7E" 
+                            title="Testflight" 
+                            logo={TbPropeller}
+                        />
                     </div>
                 </div>
             </div>
@@ -47,8 +52,16 @@ export default function SoftdevProjects(){
                     <h2 className='font-medium text-sm'>iOS Developer</h2>
                     <h2 className='text-sm text-slate-600 tracking-wide'>Zony is an iOS workout monitoring application for children with asthma. Zony also available on the watchOS as a companion app.</h2>
                     <div className="flex gap-8">
-                        <a href="https://testflight.apple.com/join/54rtzuy9" title="Testflight"><TbPropeller className="w-8 h-8 sm:w-10 sm:h-10"/></a>
-                        <a href="https://github.com/ell28/CH3_FromPiecesToProduct" title="GitHub"><FaGithub className="w-8 h-8 sm:w-10 sm:h-10"/></a>
+                        <CTAButton 
+                            href="https://testflight.apple.com/join/54rtzuy9" 
+                            title="Testflight" 
+                            logo={TbPropeller}
+                        />
+                        <CTAButton 
+                            href="https://github.com/ell28/CH3_FromPiecesToProduct" 
+                            title="GitHub" 
+                            logo={FaGithub}
+                        />
                     </div>
                 </div>
             </div>
@@ -66,7 +79,11 @@ export default function SoftdevProjects(){
                     <h2 className='font-medium text-sm'>iOS Developer</h2>
                     <h2 className='text-sm text-slate-600 tracking-wide'>This project demonstrates a 'remix' on the native iOS Contacts app, featuring MBTI-based contact grouping alongside mutual personality analysis, all built within a 2-week development time.</h2>
                     <div className="flex gap-8">
-                        <a href="https://github.com/ichsan-frds/MBTI-Contacts" title="GitHub"><FaGithub className="w-8 h-8 sm:w-10 sm:h-10"/></a>
+                        <CTAButton 
+                            href="https://github.com/ichsan-frds/MBTI-Contacts" 
+                            title="GitHub" 
+                            logo={FaGithub}
+                        />
                     </div>
                 </div>
             </div>
@@ -84,7 +101,11 @@ export default function SoftdevProjects(){
                     <h2 className='font-medium text-sm'>iOS Developer</h2>
                     <h2 className='text-sm text-slate-600 tracking-wide'>This project serves as the first step into Apple ecosystem development, built to learn Apple frameworks by delivering a functional Habit Tracker app within a 1-week timeframe.</h2>
                     <div className="flex gap-8">
-                        <a href="https://github.com/ichsan-frds/Habit-Tracker" title="GitHub"><FaGithub className="w-8 h-8 sm:w-10 sm:h-10"/></a>
+                        <CTAButton 
+                            href="https://github.com/ichsan-frds/Habit-Tracker" 
+                            title="GitHub" 
+                            logo={FaGithub}
+                        />
                     </div>
                 </div>
             </div>
@@ -102,10 +123,22 @@ export default function SoftdevProjects(){
                     <h2 className='font-medium text-sm'>Full-Stack Developer</h2>
                     <h2 className='text-sm text-slate-600 tracking-wide'>This project demonstrates a distributed computing simulation using MPI (Message Passing Interface) with dynamic load balancing, executed on an HPC environment, and controlled via an interactive Streamlit dashboard running on a local machine.</h2>
                     <div className="flex gap-8">
-                        <a href="https://github.com/ichsan-frds/Adaptive-Task-Scheduler" title="GitHub"><FaGithub className="w-8 h-8 sm:w-10 sm:h-10"/></a>
+                        <CTAButton 
+                            href="https://github.com/ichsan-frds/Adaptive-Task-Scheduler" 
+                            title="GitHub" 
+                            logo={FaGithub}
+                        />
                         <Dialog>
                             <DialogTrigger asChild>
-                                <HiOutlinePresentationChartLine title="Presentation" className="w-8 h-8 sm:w-10 sm:h-10 cursor-pointer"/>
+                                <button
+                                    type="button"
+                                    className="group inline-block w-8 h-8 sm:w-10 sm:h-10 shrink-0 focus:outline-none"
+                                >
+                                    <HiOutlinePresentationChartLine 
+                                        title="Presentation" 
+                                        className="w-full h-full transform-gpu origin-center transition-transform duration-300 group-hover:scale-110 cursor-pointer" 
+                                    />
+                                </button>
                             </DialogTrigger>
                             <DialogContent className="max-w-4xl h-[90vh] p-6">
                                 <DialogHeader>
@@ -136,7 +169,11 @@ export default function SoftdevProjects(){
                     <h2 className='font-medium text-sm'>Front-End Developer</h2>
                     <h2 className='text-sm text-slate-600 tracking-wide'>Himatif Apps is a super app made for Universitas Padjajaran Informatics Engineering Student intended to use for students and alumni internship or work database, learning materials bank, and many more.</h2>
                     <div className="flex gap-8">
-                        <a href="https://apps.himatif.org" title="Website"><MdOutlineOpenInBrowser className="w-8 h-8 sm:w-10 sm:h-10"/></a>
+                        <CTAButton 
+                            href="https://apps.himatif.org" 
+                            title="Website" 
+                            logo={MdOutlineOpenInBrowser}
+                        />
                     </div>
                 </div>
             </div>
@@ -154,8 +191,16 @@ export default function SoftdevProjects(){
                     <h2 className='font-medium text-sm'>Team Lead, Back-End Developer, and MLOps Engineer</h2>
                     <h2 className='text-sm text-slate-600 tracking-wide'>Sobat Warung is a WhatsApp Bot–based solution that empowers urban micro-shops (warung) through data-driven insights. By collecting transactional data across locations, it enables features like demand forecasting, smart stock bundling, and collaborative purchasing with nearby warung.</h2>
                     <div className="flex gap-8">
-                        <a href="http://wa.me/+14155238886?text=join%20do-tea" title="WhatsApp"><FaWhatsapp className="w-8 h-8 sm:w-10 sm:h-10"/></a>
-                        <a href="https://github.com/nrkahfirhmd/aic-14" title="GitHub"><FaGithub className="w-8 h-8 sm:w-10 sm:h-10"/></a>
+                        <CTAButton 
+                            href="http://wa.me/+14155238886?text=join%20do-tea" 
+                            title="WhatsApp" 
+                            logo={FaWhatsapp}
+                        />
+                        <CTAButton 
+                            href="https://github.com/nrkahfirhmd/aic-14" 
+                            title="GitHub" 
+                            logo={FaGithub}
+                        />
                     </div>
                 </div>
             </div>
@@ -172,8 +217,16 @@ export default function SoftdevProjects(){
                     <h2 className='font-medium text-sm'>Back-End Developer</h2>
                     <h2 className='text-sm text-slate-600 tracking-wide'>EduSiap is an educational video platform designed to support children's learning by providing engaging video content, interactive quizzes, and fun storybooks.</h2>
                     <div className="flex gap-8">
-                        <a href="https://edusiap.online" title="Website"><MdOutlineOpenInBrowser className="w-8 h-8 sm:w-10 sm:h-10"/></a>
-                        <a href="https://github.com/muhammad22015/EduSiap-8" title="GitHub"><FaGithub className="w-8 h-8 sm:w-10 sm:h-10"/></a>
+                        <CTAButton 
+                            href="https://edusiap.online" 
+                            title="Website" 
+                            logo={MdOutlineOpenInBrowser}
+                        />
+                        <CTAButton 
+                            href="https://github.com/muhammad22015/EduSiap-8" 
+                            title="GitHub" 
+                            logo={FaGithub}
+                        />
                     </div>
                 </div>
             </div>
@@ -190,7 +243,11 @@ export default function SoftdevProjects(){
                     <h2 className='font-medium text-sm'>Developer</h2>
                     <h2 className='text-sm text-slate-600 tracking-wide'>A fun final project of my university course in Digital Image Processing and Analysis that aims to explore image manipulation using Mediapipe, using either static images or live feed as the input.</h2>
                     <div className="flex gap-8">
-                        <a href="https://github.com/ichsan-frds/Image-Classification-Mediapipe" title="GitHub"><FaGithub className="w-8 h-8 sm:w-10 sm:h-10"/></a>
+                        <CTAButton 
+                            href="https://github.com/ichsan-frds/Image-Classification-Mediapipe" 
+                            title="GitHub" 
+                            logo={FaGithub}
+                        />
                     </div>
                 </div>
             </div>
@@ -208,7 +265,11 @@ export default function SoftdevProjects(){
                     <h2 className='font-medium text-sm'>Developer</h2>
                     <h2 className='text-sm text-slate-600 tracking-wide'>It is a software that serves as a dictionary for translating Old Sundanese script vocabulary into the Indonesian language.</h2>
                     <div className="flex gap-8">
-                        <a href="https://github.com/ichsan-frds/Kamus-Translasi-Aksara-Sunda" title="GitHub"><FaGithub className="w-8 h-8 sm:w-10 sm:h-10"/></a>
+                        <CTAButton 
+                            href="https://github.com/ichsan-frds/Kamus-Translasi-Aksara-Sunda" 
+                            title="GitHub" 
+                            logo={FaGithub}
+                        />
                     </div>
                 </div>
             </div>
@@ -225,7 +286,11 @@ export default function SoftdevProjects(){
                     <h2 className='font-medium text-sm'>Developer</h2>
                     <h2 className='text-sm text-slate-600 tracking-wide'>The application allows users to manage book inventory, member records, and borrowing activities through an interactive desktop interface.</h2>
                     <div className="flex gap-8">
-                        <a href="https://github.com/ichsan-frds/Library-Management-System" title="GitHub"><FaGithub className="w-8 h-8 sm:w-10 sm:h-10"/></a>
+                        <CTAButton 
+                            href="https://github.com/ichsan-frds/Library-Management-System" 
+                            title="GitHub" 
+                            logo={FaGithub}
+                        />
                     </div>
                 </div>
             </div>

@@ -2,6 +2,7 @@ import { FaGithub } from "react-icons/fa";
 import { FaItchIo } from "react-icons/fa";
 import { FaFigma } from "react-icons/fa";
 import { TbPropeller } from "react-icons/tb";
+import { CTAButton } from "./custom-ui/CTAButton";
 
 export default function GameDevProjects(){
     return (
@@ -21,8 +22,16 @@ export default function GameDevProjects(){
                     <h2 className='font-medium text-sm'>Game Designer, Producer, and Developer</h2>
                     <h2 className='text-sm text-slate-600 tracking-wide'>TCG is a real-time action card battler where you dive into dungeons to explore the unknown that invades the earth.</h2>
                     <div className="flex gap-8">
-                        <a href="https://testflight.apple.com/join/yNDMBs97" title="Testflight"><TbPropeller className="w-8 h-8 sm:w-10 sm:h-10"/></a>
-                        <a href="https://www.figma.com/board/6dO5draZGoZcqpIetLwb4i/CH5---Gameplay-Flow?node-id=0-1&t=8ewkNJb6lAGNxgcV-0" title="Figma"><FaFigma className="w-8 h-8 sm:w-10 sm:h-10"/></a>
+                        <CTAButton 
+                            href="https://testflight.apple.com/join/yNDMBs97" 
+                            title="Testflight" 
+                            logo={TbPropeller}
+                        />
+                        <CTAButton 
+                            href="https://www.figma.com/board/6dO5draZGoZcqpIetLwb4i/CH5---Gameplay-Flow?node-id=0-1&t=8ewkNJb6lAGNxgcV-0" 
+                            title="Figma" 
+                            logo={FaFigma}
+                        />
                     </div>
                 </div>
             </div>
@@ -41,8 +50,16 @@ export default function GameDevProjects(){
                     <h2 className='font-medium text-sm'>Game Designer & Developer</h2>
                     <h2 className='text-sm text-slate-600 tracking-wide'>Warnet is a 2D comedy stealth simulation set in an Indonesian internet café (warnet) during the early 2000s. The player controls a teenager attempting to secretly download an enormous file before session time runs out, while avoiding detection by the Operator (OP Warnet).</h2>
                     <div className="flex gap-8">
-                        <a href="https://tabgn.itch.io/237-warnet-tunggu-aku-buat-game-nanti-pc" title="Itch.io"><FaItchIo className="w-8 h-8 sm:w-10 sm:h-10"/></a>
-                        <a href="https://www.figma.com/board/zhOAd80LZjaVenRtq1woy6/Gameseed-2026---Coders-Artist?node-id=0-1&t=Qcf1dFVkXvvnzJHA-1" title="Figma"><FaFigma className="w-8 h-8 sm:w-10 sm:h-10"/></a>
+                        <CTAButton 
+                            href="https://tabgn.itch.io/237-warnet-tunggu-aku-buat-game-nanti-pc" 
+                            title="Itch.io" 
+                            logo={FaItchIo}
+                        />
+                        <CTAButton 
+                            href="https://www.figma.com/board/zhOAd80LZjaVenRtq1woy6/Gameseed-2026---Coders-Artist?node-id=0-1&t=Qcf1dFVkXvvnzJHA-1" 
+                            title="Figma" 
+                            logo={FaFigma}
+                        />
                     </div>
                 </div>
             </div>
@@ -60,7 +77,11 @@ export default function GameDevProjects(){
                     <h2 className='font-medium text-sm'>Game Developer</h2>
                     <h2 className='text-sm text-slate-600 tracking-wide'>LittleNest is an interactive VR simulation game that allows players to experience the challenges and responsibilities of caring for a baby firsthand. Designed with a learning by doing approach, this game immerses players in the role of a caregiver, offering a hands-on learning experience beyond just reading or watching theory.</h2>
                     <div className="flex gap-8">
-                        <a href="https://github.com/ichsan-frds/LittleNest-VR" title="GitHub"><FaGithub className="w-8 h-8 sm:w-10 sm:h-10"/></a>
+                        <CTAButton 
+                            href="https://github.com/ichsan-frds/LittleNest-VR" 
+                            title="GitHub" 
+                            logo={FaGithub}
+                        />
                     </div>
                 </div>
             </div>
