@@ -2,6 +2,7 @@ import { FaGithub } from "react-icons/fa";
 import { FaWhatsapp } from "react-icons/fa";
 import { MdOutlineOpenInBrowser } from "react-icons/md";
 import { HiOutlinePresentationChartLine } from "react-icons/hi";
+import { TbPropeller } from "react-icons/tb";
 import {
   Dialog,
   DialogContent,
@@ -13,6 +14,80 @@ import {
 export default function SoftdevProjects(){
     return (
         <>
+            <div className='grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 lg:grid-cols-3 gap-12 sm:gap-0 lg:gap-8 pt-4 pb-12'>
+               <img src="https://raw.githubusercontent.com/ichsan-frds/Image-Repo/refs/heads/main/LittleStARCoverPhoto.jpeg" alt="Little StAR" 
+                    className='bg-slate-200 col-span-1 md:col-span-2 lg:col-span-1 rounded-md object-cover sm:aspect-square sm:w-[256px] sm:h-[256px]'/>
+                <div className='flex-col md:col-span-3 lg:col-span-2 space-y-4'>
+                    <div className='flex gap-x-6 sm:text-sm md:text-base text-slate-600'>
+                        <time dateTime="2025-06-24" className='flex gap-x-2 text-sm text-slate-400'>July 10, 2026</time>
+                        <span className='flex gap-x-2 text-xs self-center'>Swift</span>
+                        <span className='flex gap-x-2 text-xs self-center'>ARKit</span>
+                        <span className='flex gap-x-2 text-xs self-center'>RealityKit</span>
+                        <span className='flex gap-x-2 text-xs self-center'>AVFoundation</span>
+                    </div>
+                    <h1 className='font-medium text-lg leading-7 tracking-wide'>Little StAR</h1>
+                    <h2 className='font-medium text-sm'>iOS Developer & AR Developer</h2>
+                    <h2 className='text-sm text-slate-600 tracking-wide'>Little StAR brings children’s stories to life through an interactive iOS AR experience, combining magical engagement with many interaction variety to keep kids focused without overstimulating them.</h2>
+                    <div className="flex gap-8">
+                        <a href="https://testflight.apple.com/join/A6a5Sj7E" title="Testflight"><TbPropeller className="w-8 h-8 sm:w-10 sm:h-10"/></a>
+                    </div>
+                </div>
+            </div>
+            <div className='grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 lg:grid-cols-3 gap-12 sm:gap-0 lg:gap-8 pt-4 pb-12'>
+               <img src="https://raw.githubusercontent.com/ell28/CH3_FromPiecesToProduct/refs/heads/main/ZonyImage.png" alt="Zony" 
+                    className='bg-slate-200 col-span-1 md:col-span-2 lg:col-span-1 rounded-md object-cover sm:aspect-square sm:w-[256px] sm:h-[256px]'/>
+                <div className='flex-col md:col-span-3 lg:col-span-2 space-y-4'>
+                    <div className='flex gap-x-6 sm:text-sm md:text-base text-slate-600'>
+                        <time dateTime="2025-06-24" className='flex gap-x-2 text-sm text-slate-400'>June 11, 2026</time>
+                        <span className='flex gap-x-2 text-xs self-center'>Swift</span>
+                        <span className='flex gap-x-2 text-xs self-center'>SwiftUI</span>
+                        <span className='flex gap-x-2 text-xs self-center'>HealthKit</span>
+                    </div>
+                    <h1 className='font-medium text-lg leading-7 tracking-wide'>Zony</h1>
+                    <h2 className='font-medium text-sm'>iOS Developer</h2>
+                    <h2 className='text-sm text-slate-600 tracking-wide'>Zony is an iOS workout monitoring application for children with asthma. Zony also available on the watchOS as a companion app.</h2>
+                    <div className="flex gap-8">
+                        <a href="https://testflight.apple.com/join/54rtzuy9" title="Testflight"><TbPropeller className="w-8 h-8 sm:w-10 sm:h-10"/></a>
+                        <a href="https://github.com/ell28/CH3_FromPiecesToProduct" title="GitHub"><FaGithub className="w-8 h-8 sm:w-10 sm:h-10"/></a>
+                    </div>
+                </div>
+            </div>
+            <div className='grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 lg:grid-cols-3 gap-12 sm:gap-0 lg:gap-8 pt-4 pb-12'>
+               <img src="https://raw.githubusercontent.com/ichsan-frds/MBTI-Contacts/refs/heads/main/MBTIContactsImage.png" alt="AURA" 
+                    className='bg-slate-200 col-span-1 md:col-span-2 lg:col-span-1 rounded-md object-cover sm:aspect-square sm:w-[256px] sm:h-[256px]'/>
+                <div className='flex-col md:col-span-3 lg:col-span-2 space-y-4'>
+                    <div className='flex gap-x-6 sm:text-sm md:text-base text-slate-600'>
+                        <time dateTime="2025-06-24" className='flex gap-x-2 text-sm text-slate-400'>Apr 28, 2026</time>
+                        <span className='flex gap-x-2 text-xs self-center'>Swift</span>
+                        <span className='flex gap-x-2 text-xs self-center'>SwiftUI</span>
+                        <span className='flex gap-x-2 text-xs self-center'>SwiftData</span>
+                    </div>
+                    <h1 className='font-medium text-lg leading-7 tracking-wide'>AURA</h1>
+                    <h2 className='font-medium text-sm'>iOS Developer</h2>
+                    <h2 className='text-sm text-slate-600 tracking-wide'>This project demonstrates a 'remix' on the native iOS Contacts app, featuring MBTI-based contact grouping alongside mutual personality analysis, all built within a 2-week development time.</h2>
+                    <div className="flex gap-8">
+                        <a href="https://github.com/ichsan-frds/MBTI-Contacts" title="GitHub"><FaGithub className="w-8 h-8 sm:w-10 sm:h-10"/></a>
+                    </div>
+                </div>
+            </div>
+            <div className='grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 lg:grid-cols-3 gap-12 sm:gap-0 lg:gap-8 pt-4 pb-12'>
+               <img src="https://raw.githubusercontent.com/ichsan-frds/Habit-Tracker/refs/heads/main/HabitTrackerImage.png" alt="Habit Tracker" 
+                    className='bg-slate-200 col-span-1 md:col-span-2 lg:col-span-1 rounded-md object-cover sm:aspect-square sm:w-[256px] sm:h-[256px]'/>
+                <div className='flex-col md:col-span-3 lg:col-span-2 space-y-4'>
+                    <div className='flex gap-x-6 sm:text-sm md:text-base text-slate-600'>
+                        <time dateTime="2025-06-24" className='flex gap-x-2 text-sm text-slate-400'>Mar 13, 2026</time>
+                        <span className='flex gap-x-2 text-xs self-center'>Swift</span>
+                        <span className='flex gap-x-2 text-xs self-center'>SwiftUI</span>
+                        <span className='flex gap-x-2 text-xs self-center'>SwiftData</span>
+                    </div>
+                    <h1 className='font-medium text-lg leading-7 tracking-wide'>Habit Tracker</h1>
+                    <h2 className='font-medium text-sm'>iOS Developer</h2>
+                    <h2 className='text-sm text-slate-600 tracking-wide'>This project serves as the first step into Apple ecosystem development, built to learn Apple frameworks by delivering a functional Habit Tracker app within a 1-week timeframe.</h2>
+                    <div className="flex gap-8">
+                        <a href="https://github.com/ichsan-frds/Habit-Tracker" title="GitHub"><FaGithub className="w-8 h-8 sm:w-10 sm:h-10"/></a>
+                    </div>
+                </div>
+            </div>
             <div className='grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 lg:grid-cols-3 gap-12 sm:gap-0 lg:gap-8 pt-4 pb-12'>
                 <img src="https://raw.githubusercontent.com/ichsan-frds/Adaptive-Task-Scheduler/refs/heads/main/AdaptiveTaskSchedulerImage.png" alt="Adaptive Task Scheduler" 
                     className='bg-slate-200 col-span-1 md:col-span-2 lg:col-span-1 rounded-md object-cover sm:aspect-square sm:w-[256px] sm:h-[256px]'/>
@@ -99,24 +174,6 @@ export default function SoftdevProjects(){
                     <div className="flex gap-8">
                         <a href="https://edusiap.online" title="Website"><MdOutlineOpenInBrowser className="w-8 h-8 sm:w-10 sm:h-10"/></a>
                         <a href="https://github.com/muhammad22015/EduSiap-8" title="GitHub"><FaGithub className="w-8 h-8 sm:w-10 sm:h-10"/></a>
-                    </div>
-                </div>
-            </div>
-            <div className='grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 lg:grid-cols-3 gap-12 sm:gap-0 lg:gap-8 pt-4 pb-12'>
-                <img src="https://raw.githubusercontent.com/ichsan-frds/LittleNest-VR/refs/heads/main/LittleNestImage.png" alt="VR Project" 
-                    className='bg-slate-200 col-span-1 md:col-span-2 lg:col-span-1 rounded-md object-cover sm:aspect-square sm:w-[256px] sm:h-[256px]'/>
-                <div className='flex-col md:col-span-3 lg:col-span-2 space-y-4'>
-                    <div className='flex gap-x-6 sm:text-sm md:text-base text-slate-600'>
-                        <time dateTime="2025-06-18" className='flex gap-x-2 text-sm text-slate-400'>June 18, 2025</time>
-                        <span className='flex gap-x-2 text-xs self-center'>Unity</span>
-                        <span className='flex gap-x-2 text-xs self-center'>C#</span>
-                        <span className='flex gap-x-2 text-xs self-center'>Blender</span>
-                    </div>
-                    <h1 className='font-medium text-lg leading-7 tracking-wide'>LittleNest</h1>
-                    <h2 className='font-medium text-sm'>Game Designer & Developer</h2>
-                    <h2 className='text-sm text-slate-600 tracking-wide'>LittleNest is an interactive VR simulation game that allows players to experience the challenges and responsibilities of caring for a baby firsthand. Designed with a learning by doing approach, this game immerses players in the role of a caregiver, offering a hands-on learning experience beyond just reading or watching theory.</h2>
-                    <div className="flex gap-8">
-                        <a href="https://github.com/ichsan-frds/LittleNest-VR" title="GitHub"><FaGithub className="w-8 h-8 sm:w-10 sm:h-10"/></a>
                     </div>
                 </div>
             </div>

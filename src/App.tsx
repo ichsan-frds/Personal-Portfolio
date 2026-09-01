@@ -5,6 +5,7 @@ import WorkExperience from './components/WorkExperience';
 import OrganizationalExperience from './components/OrganizationalExperience';
 import DataProjects from './components/DataProjects';
 import SoftdevProjects from './components/SoftDevProjects.tsx';
+import GameDevProjects from './components/GameDevProjects.tsx';
 import Certifications from './components/Certifications.tsx';
 import { GiArtificialIntelligence } from "react-icons/gi";
 import { MdDataThresholding } from "react-icons/md";
@@ -21,7 +22,7 @@ import {
 
 function App() {
   const [activeExp, setActiveExp] = useState<'work' | 'organizational'>('work');
-  const [activeProject, setActiveProject] = useState<'data' | 'softdev'>('data');
+  const [activeProject, setActiveProject] = useState<'data' | 'softdev' | 'gamedev'>('data');
   
   useEffect(() => {
       const sections = document.querySelectorAll<HTMLElement>(".text-color-change");
@@ -172,9 +173,20 @@ function App() {
                   >
                     Software Dev
                   </button>
+                  <button
+                    onClick={() => setActiveProject('gamedev')}
+                    className={`px-6 py-2 font-semibold transition-all duration-300 w-full cursor-pointer ${
+                      activeProject === 'gamedev'
+                        ? 'bg-black text-white'
+                        : 'bg-white text-black'
+                    }`}
+                  >
+                    Game Dev
+                  </button>
               </div>
               {activeProject === 'data' && <DataProjects />}
               {activeProject === 'softdev' && <SoftdevProjects />}
+              {activeProject === 'gamedev' && <GameDevProjects />}
           </div>
           <div className='px-8 space-y-8 pb-16'>
               <h1 id="certifications" className='text-3xl font-bold tracking-tight'>Certifications</h1>

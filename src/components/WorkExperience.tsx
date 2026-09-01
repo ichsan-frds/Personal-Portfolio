@@ -3,23 +3,56 @@ import { Avatar, AvatarImage } from "../components/ui/avatar"
 export default function WorkExperience(){
     return (
         <>
-            <div className="grid grid-cols-1 md:grid-cols-3 pb-8 gap-y-4">
-                <div className="flex items-center gap-4 md:block">
-                    <Avatar className="h-12 w-12 bg-slate-200 md:hidden">
-                        <AvatarImage src="https://raw.githubusercontent.com/ichsan-frds/Image-Repo/refs/heads/main/AppleDevAcademy_50px.png" />
-                    </Avatar>
-                    <div>
-                        <h3 className='font-bold'>Apple Developer Academy @ BINUS - Bali</h3>
-                        <h3 className='text-slate-600'>Junior iOS Developer</h3>
+            <div className="flex flex-col pb-8 gap-y-6">
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-y-4">
+                    <div className="flex items-center gap-4 md:block">
+                        <Avatar className="h-12 w-12 bg-slate-200 md:hidden">
+                            <AvatarImage src="https://raw.githubusercontent.com/ichsan-frds/Image-Repo/refs/heads/main/AppleDevAcademy_50px.png" />
+                        </Avatar>
+                        <div>
+                            <h3 className='font-bold'>Apple Developer Academy @ BINUS - Bali</h3>
+                            <h3 className='text-slate-600'>iOS & Game Development</h3>
+                        </div>
                     </div>
-                </div>
                     <Avatar className="h-12 w-12 bg-slate-200 justify-self-center self-center hidden md:block">
                         <AvatarImage src="https://raw.githubusercontent.com/ichsan-frds/Image-Repo/refs/heads/main/AppleDevAcademy_50px.png" />
                     </Avatar>
-                    <h3 className="md:justify-self-end self-center text-slate-600">March 2026 - December 2026</h3>
-                    <p className="md:col-span-3 text-sm text-slate-400 leading-7">
-                        Successfully selected from over 13.000 applicants as one of the 175 participants in Cohort 9, with 1.3% acceptance rate.
-                    </p>
+                </div>
+                <div className="md:ml-6 md:pl-6 md:border-l md:border-slate-200 flex flex-col gap-y-8">
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-y-2">
+                        <div className="md:col-span-2">
+                            <h4 className="font-semibold text-slate-600">Junior iOS Developer</h4>
+                        </div>
+                        <span className="justify-self-end self-center text-slate-600">March 2026 - Present</span>
+                        <p className="md:col-span-3 text-sm text-slate-400 leading-7 mt-2">
+                            Successfully selected from over 6.600 applicants as one of the 220 participants in Cohort 2, with 3.3% acceptance rate. Apple Developer Academy @ BINUS - Bali is one of the two International Academy and the most diverse cohort Academy in the world. <br/>
+                            • Developed a total of 6 apps & 1 interactive prototype across iOS, watchOS, and macOS using SwiftUI, SwiftData, HealthKit, WatchConnectivity, ARKit, RealityKit, AVFoundation, as well as Unity and Godot engines. <br/>
+                            • Successfully launched 3 apps onto TestFlight: Zony (an iOS/watchOS workout monitoring application for children with asthma), Little StAR (an interactive iOS AR storybook), and The Chronicles of Gilbert (TCG) (a macOS action deckbuilding video game). <br/>
+                            • Responsible for developing core interactive gamification features across 2 apps to drive user interaction.
+                        </p>
+                    </div>
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-y-2">
+                        <div className="md:col-span-2">
+                            <h4 className="font-semibold text-slate-600">Junior Game Designer & Developer</h4>
+                        </div>
+                        <span className="justify-self-end self-center text-slate-600">June 2026 - Present</span>
+                        <p className="md:col-span-3 text-sm text-slate-400 leading-7 mt-2">
+                            • Developed 2 PC games from ideation to deployment, creating Game Design Documents (GDD) to serve as the single source of truth for developers, artists, and sound engineers, while directly contributing to core game development as a developer. <br/>
+                            • Successfully submitted one title to a national game jam, achieving a Top 91 placement. <br />
+                            • Showcased at a high-traffic expo, maintaining a continuously packed booth for two hours straight while gathering actionable player feedback to drive post-exhibition refinements.
+                        </p>
+                    </div>
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-y-2">
+                        <div className="md:col-span-2">
+                            <h4 className="font-semibold text-slate-600">Junior Game Producer</h4>
+                        </div>
+                        <span className="justify-self-end self-center text-slate-600">July 2026 - August 2026</span>
+                        <p className="md:col-span-3 text-sm text-slate-400 leading-7 mt-2">
+                            • Transitioned into the Game Producer role following the completion and continuous refinement of the Game Design Document (GDD), made sure the deliverables from the execution phase aligns perfectly with the GDD. <br />
+                            • Monitored project timelines, and strictly guarded scope to ensure all technical and creative outputs aligned with the original design specifications while meeting the project deadlines.
+                        </p>
+                    </div>
+                </div>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-3 pb-8 gap-y-4">
                 <div className="flex items-center gap-4 md:block">
