@@ -21,9 +21,9 @@ export default function GameDevProjects() {
                     </div>
                     <h1 className='font-medium text-lg leading-7 tracking-wide'>Body Count: Shibuya Crossing</h1>
                     <h2 className='font-medium text-sm'>Game Designer and Developer</h2>
-                    <h2 className='text-sm text-slate-600 tracking-wide'>Body Count is a crowd-spotting game set in the bustle of Shibuya. Read the target’s traits, tap the right person, and use upgrades and special passersby to reach each wave’s score target before your catches run out.</h2>
+                    <h2 className='text-sm text-slate-600 tracking-wide'>Body Count is an iOS crowd-spotting game set in the bustle of Shibuya. Read the target’s traits, tap the right person, and use upgrades and special passersby to reach each wave’s score target before your catches run out.</h2>
                     <div className="flex flex-wrap gap-2 pt-1">
-                        {["Arcade", "Casual", "Hidden Object"].map((genre) => (
+                        {["Arcade", "Casual", "Hidden Object", "Roguelike"].map((genre) => (
                             <span
                                 key={genre}
                                 className="rounded-full bg-slate-100 px-3 py-1 text-xs font-medium text-slate-600"

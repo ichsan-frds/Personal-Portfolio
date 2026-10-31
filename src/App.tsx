@@ -80,7 +80,7 @@ function App() {
                               </DialogHeader>
                               <div className="mt-4 w-full h-[70vh]">
                                   <iframe
-                                      src="https://docs.google.com/file/d/1owpLjB8knBz_DESHeCo7DxpIAbt9Is3t/preview"
+                                      src="https://docs.google.com/file/d/1gtS4GI9UXp1GX2c0fZE65yyAIGVEXyBR/preview"
                                       className="w-full h-full border rounded-md"
                                       title="CV PDF"
                                   />
