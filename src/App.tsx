@@ -7,8 +7,8 @@ import DataProjects from './components/DataProjects';
 import SoftdevProjects from './components/SoftDevProjects.tsx';
 import GameDevProjects from './components/GameDevProjects.tsx';
 import Certifications from './components/Certifications.tsx';
-import { GiArtificialIntelligence } from "react-icons/gi";
-import { MdDataThresholding } from "react-icons/md";
+// import { GiArtificialIntelligence } from "react-icons/gi";
+// import { MdDataThresholding } from "react-icons/md";
 import { PiHandshake } from "react-icons/pi";
 import { IoDocumentsOutline } from "react-icons/io5";
 import { useEffect, useState } from 'react';
@@ -59,13 +59,13 @@ function App() {
           <div className='grid grid-cols-1 md:grid-cols-2 gap-x-12 px-8 pt-16'>
               <div className='col-span-1 space-y-4'>
                   <p className='text-slate-600 font-medium'>Welcome Strangers!</p>
-                  <h1 className='text-4xl font-medium'>I'm Ichsan, AI & Data Enthusiast from Indonesia</h1>
-                  <div className='flex gap-x-4 text-slate-600'>
+                  <h1 className='text-4xl font-medium'>I'm Ichsan, a Generalist Software Developer from Indonesia</h1>
+                  {/* <div className='flex gap-x-4 text-slate-600'>
                       <span className='flex gap-x-2'><GiArtificialIntelligence size={24}/>Data Science</span>
                       <span className='flex gap-x-2'><MdDataThresholding size={24}/>Data Analysis</span>
-                  </div>
-                  <p className='text-slate-600'>Driven by a deep curiosity about how the world works and how technology fits into it.
-                    I believe that learning never truly ends, and I aim to use my skills and experiences to empower others and contribute meaningfully to the world around me.
+                  </div> */}
+                  <p className='text-slate-600'>with <strong>2+ years</strong> of combined professional experience across <strong>AI, web, mobile, and game development</strong>, 
+                    gained through internships, apprenticeships, freelance, national competitions, and even co-founded an indie game company.
                   </p>
                   <div className='grid grid-cols-1 sm:grid-cols-2 justify-self-center gap-4'>
                     <Dialog>

@@ -37,8 +37,8 @@ export default function WorkExperience(){
                         </div>
                         <span className="justify-self-end self-center text-slate-600">June 2026 - Present</span>
                         <p className="md:col-span-3 text-sm text-slate-400 leading-7 mt-2">
-                            • Developed 2 PC games from ideation to deployment, creating Game Design Documents (GDD) to serve as the single source of truth for developers, artists, and sound engineers, while directly contributing to core game development as a developer. <br/>
-                            • Successfully submitted one title to a national game jam, achieving a Top 91 placement. <br />
+                            • Developed 2 PC and 1 mobile games from ideation to deployment, creating Game Design Documents (GDDs) as a single source of truth for developers, artists, and sound engineers, while directly contributing to core game development as a developer. <br/>
+                            • Published one title in an international game jam, achieving 6th place, and published another to a national game jam, securing a Top 91 placement. <br />
                             • Showcased at a high-traffic expo, maintaining a continuously packed booth for two hours straight while gathering actionable player feedback to drive post-exhibition refinements.
                         </p>
                     </div>
