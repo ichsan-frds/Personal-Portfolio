@@ -26,8 +26,8 @@ export default function WorkExperience(){
                         <span className="justify-self-end self-center text-slate-600">March 2026 - Present</span>
                         <p className="md:col-span-3 text-sm text-slate-400 leading-7 mt-2">
                             Successfully selected from over 6.600 applicants as one of the 220 participants in Cohort 2, with 3.3% acceptance rate. Apple Developer Academy @ BINUS - Bali is one of the two International Academy and the most diverse cohort Academy in the world. <br/>
-                            • Developed a total of 6 apps & 1 interactive prototype across iOS, watchOS, and macOS using SwiftUI, SwiftData, HealthKit, WatchConnectivity, ARKit, RealityKit, AVFoundation, as well as Unity and Godot engines. <br/>
-                            • Successfully launched 3 apps onto TestFlight: Zony (an iOS/watchOS workout monitoring application for children with asthma), Little StAR (an interactive iOS AR storybook), and The Chronicles of Gilbert (TCG) (a macOS action deckbuilding video game). <br/>
+                            • Developed a total of 7 apps & 1 interactive prototype across iOS, watchOS, and macOS using SwiftUI, SwiftData, HealthKit, WatchConnectivity, ARKit, RealityKit, AVFoundation, as well as Unity and Godot engines. <br/>
+                            • Successfully launched 4 apps onto TestFlight: Zony (an iOS/watchOS workout monitoring application for children with asthma), Little StAR (an interactive iOS AR storybook), The Chronicles of Gilbert (TCG) (a macOS action deckbuilding video game), and ...Again ...Again ...Again (an iOS story-driven visual novel game). <br/>
                             • Responsible for developing core interactive gamification features across 2 apps to drive user interaction.
                         </p>
                     </div>
@@ -37,7 +37,7 @@ export default function WorkExperience(){
                         </div>
                         <span className="justify-self-end self-center text-slate-600">June 2026 - Present</span>
                         <p className="md:col-span-3 text-sm text-slate-400 leading-7 mt-2">
-                            • Developed 2 PC and 1 mobile games from ideation to deployment, creating Game Design Documents (GDDs) as a single source of truth for developers, artists, and sound engineers, while directly contributing to core game development as a developer. <br/>
+                            • Developed 2 PC and 2 mobile games from ideation to deployment, creating Game Design Documents (GDDs) as a single source of truth for developers, artists, and sound engineers, while directly contributing to core game development as a developer. <br/>
                             • Published one title in an international game jam, achieving 6th place, and published another to a national game jam, securing a Top 91 placement. <br />
                             • Showcased at a high-traffic expo, maintaining a continuously packed booth for two hours straight while gathering actionable player feedback to drive post-exhibition refinements.
                         </p>

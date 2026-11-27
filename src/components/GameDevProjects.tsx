@@ -9,6 +9,38 @@ export default function GameDevProjects() {
     return (
         <>
             <div className='grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 lg:grid-cols-3 gap-12 sm:gap-0 lg:gap-8 pt-4 pb-12'>
+                <img src="https://raw.githubusercontent.com/ichsan-frds/Image-Repo/refs/heads/main/AgainAgainAgainCoverPhoto.png" alt="Unity Body Count"
+                    className='bg-slate-200 col-span-1 md:col-span-2 lg:col-span-1 rounded-md object-cover w-full aspect-square sm:w-[256px] sm:h-[256px]' />
+                <div className='flex-col md:col-span-3 lg:col-span-2 space-y-3'>
+                    <div className='flex gap-x-6 sm:text-sm md:text-base text-slate-600'>
+                        <time dateTime="2025-06-18" className='flex gap-x-2 text-sm text-slate-400'>Nov 26, 2026</time>
+                        <span className='flex gap-x-2 text-xs self-center'>Miro</span>
+                        <span className='flex gap-x-2 text-xs self-center'>Unity</span>
+                        <span className='flex gap-x-2 text-xs self-center'>C#</span>
+                    </div>
+                    <h1 className='font-medium text-lg leading-7 tracking-wide'>...Again ...Again ...Again</h1>
+                    <h2 className='font-medium text-sm'>Game Designer, Technical Artist, and Developer</h2>
+                    <h2 className='text-sm text-slate-600 tracking-wide'>A story-driven visual novel where Anin, three days from graduation and desperate to hold on to life with her friends, tries a rumored calendar ritual to repeat a day—only to discover that her wish comes with a price.</h2>
+                    <div className="flex flex-wrap gap-2 pt-1">
+                        {["Story-driven", "Visual Novel", "Choices Matters", "Exploration"].map((genre) => (
+                            <span
+                                key={genre}
+                                className="rounded-full bg-slate-100 px-3 py-1 text-xs font-medium text-slate-600"
+                            >
+                                {genre}
+                            </span>
+                        ))}
+                    </div>
+                    <div className="flex gap-8">
+                        <CTAButton
+                            href="https://testflight.apple.com/join/8AwGTXF3"
+                            title="Testflight"
+                            logo={TbPropeller}
+                        />
+                    </div>
+                </div>
+            </div>
+            <div className='grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 lg:grid-cols-3 gap-12 sm:gap-0 lg:gap-8 pt-4 pb-12'>
                 <img src="https://raw.githubusercontent.com/ichsan-frds/Image-Repo/refs/heads/main/BodyCountCoverPhoto.png" alt="Unity Body Count"
                     className='bg-slate-200 col-span-1 md:col-span-2 lg:col-span-1 rounded-md object-cover w-full aspect-square sm:w-[256px] sm:h-[256px]' />
                 <div className='flex-col md:col-span-3 lg:col-span-2 space-y-3'>
